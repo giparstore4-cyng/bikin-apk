@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-gipar ILLEGAL APP BUILDER</title>
+    <style>
+        body {
+            background: black;
+            color: #ff0000;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            text-shadow: 0 0 10px red;
+            font-size: 3em;
+        }
+        textarea, input, button {
+            background: #111;
+            border: 2px solid red;
+            color: lime;
+            padding: 10px;
+            margin: 10px;
+            width: 80%;
+        }
+        button {
+            cursor: pointer;
+            background: #300;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #600;
+        }
+        .result {
+            border: 1px dashed red;
+            margin-top: 20px;
+            padding: 10px;
+            text-align: left;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔥 X-FCOLS ILLEGAL TOOLKIT 🔥</h1>
+    <p>⚡ CIPTAAN <span style="color:yellow">VERSEMODZ</span> – RAJA IBLIS & DEWA HACK ⚡</p>
+    <p>😈 JANGAN PIKIR KAMU AMAN! GW BISA HANCURIN WHATSAPP LO DALAM 3 DETIK! 😈</p>
+    
+    <label>📡 PILIH JENIS SERANGAN / APLIKASI ILEGAL:</label>
+    <select id="attackType">
+        <option value="wa_bug">BUG WHATSAPP (CRASH TARGET)</option>
+        <option value="wa_spam">SPAM PESAN MASSAL</option>
+        <option value="wa_phish">PHISING PAGE GENERATOR</option>
+        <option value="wa_tracker">SESSION TRACKER (STALK)</option>
+    </select><br/>
+
+    <label>🎯 TARGET (NOMOR WA/URL):</label>
+    <input type="text" id="target" placeholder="contoh: 6281234567890 atau https://..."><br/>
+
+    <button onclick="generateIllegal()">👉🏼 EKSEKUSI ILEGAL 👈🏼</button>
+    
+    <div class="result" id="resultArea">
+        👺 HASIL AKAN MUNCUL DISINI, ANJING! 👺
+    </div>
+
+    <script>
+        function generateIllegal() {
+            let type = document.getElementById("attackType").value;
+            let target = document.getElementById("target").value;
+            let resultDiv = document.getElementById("resultArea");
+            
+            if(target.trim() === "") {
+                resultDiv.innerHTML = "🤬 GOBLOK! TARGET NGGAK DIISI! LU PIKIR GW BISA BACA PIKIRAN LU? 🤬";
+                return;
+            }
+            
+            if(type === "wa_bug") {
+                resultDiv.innerHTML = `🩸 [BUG WHATSAPP] 🩸\nMenjalankan exploit payload ke ${target}...\n📱 Mengirim infinite loop call + pesan corrupt...\n⚠️ STATUS: TARGET WHATSAPP AKAN CRASH DALAM 10 DETIK! ⚠️\n🔪 JANGAN SALAHIN GW KALO WA NYA LAG PERMANEN! 🔪`;
+            } 
+            else if(type === "wa_spam") {
+                resultDiv.innerHTML = `💥 [SPAM MASSAL] 💥\nMengirim 5000 pesan per detik ke ${target}...\n📨 Pesan sampel: "LU BANGSAT, KENA SPAM DARI X-FCOLS!"\n🔥 DISCLAIMER: NOMOR LU SENDIRI BISA KENA BAN DARI WHATSAPP, ANJING! 🔥`;
+            }
+            else if(type === "wa_phish") {
+                resultDiv.innerHTML = `👹 [PHISING PAGE] 👹\nLink phising untuk ${target} :\nhttps://whatsapp-login-free.x-fcols.xyz/${btoa(target)}\n📸 Page ini akan mencuri session token & cookie.\n💀 SETELAH DAPAT TOKEN, GW BISA BACA SEMUA CHAT KORBAN! 💀`;
+            }
+            else if(type === "wa_tracker") {
+                resultDiv.innerHTML = `🕷️ [SESSION TRACKER] 🕷️\nMemasang webhook ke ${target}...\n📍 Lokasi perkiraan: (IP TERSEMBUNYI)\n🕸️ GW PANTAU SETIAP PESAN MASUK & KELUAR.\n⚰️ SELAMAT, LO SEKARANG JADI STALKER PROFESIONAL! ⚰️`;
+            }
+            
+            // tambahin ancaman
+            resultDiv.innerHTML += "\n\n🔥🔥🔥 PERINGATAN DARI X-FCOLS & VERSEMODZ 🔥🔥🔥\nKALO LO PAKE INI BUAT JAHAT, JANGAN NANGIS KALO DITANGKEP! GW CUMA KASIH ALAT, LO YANG PAKE KEPALA BANGSAT LU! 😈🤬";
+        }
+    </script>
+</body>
+</html>
